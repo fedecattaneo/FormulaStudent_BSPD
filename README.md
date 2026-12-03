@@ -11,6 +11,7 @@ The board spacing and traces are not optimized.
 The documentation in the README is in Italian, but it will be translated into English.
 
 For LTSpice -> LTSpice_BSPD.asc
+
 For Eagle -> PCB_BSPD.brd and PCB_BSPD.sch
 
 # Introduzione
